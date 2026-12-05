@@ -1,0 +1,10 @@
+{
+  "schema": "synth.project/v1",
+  "name": "solanum-lycopersicum",
+  "domain": "biosphere",
+  "fiction": false,
+  "quality_profile": "production16",
+  "entry_source": "source/solanum-lycopersicum.vibe",
+  "actuation_source": "source/actuation.vibe",
+  "manifest": "manifest.q42.yaml"
+}
